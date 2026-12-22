@@ -3,9 +3,9 @@ entries:
   floriapp:
   - apiVersion: v2
     appVersion: "743"
-    created: "2026-12-17T16:51:08.903562429Z"
+    created: "2026-12-22T21:26:21.039273121Z"
     description: Install a flori.app environment
-    digest: c92821604ade3285f089ebba3a9ea7526f9c8705510169b9bc48fa6fdbe2e3c7
+    digest: e60d3690b2e20cff6366a1ee61f93cbf2c6dc7716e03b3cba2e2e0fbfa9d22a2
     icon: https://raw.githubusercontent.com/floriapp/helm/main/floriapp-logo.png
     name: floriapp
     type: application
@@ -2237,10 +2237,10 @@ entries:
   floriapp-mongodb:
   - apiVersion: v2
     appVersion: 4.4.6
-    created: "2026-12-17T16:51:08.90376449Z"
+    created: "2026-12-22T21:26:21.039618014Z"
     description: Install Mongodb configured as a statefulset for use with a flori.app
       application in kubernetes
-    digest: 179aa6bb672e60919b8f43ed5e0f8c86174c6a18d3db45e8352bd038cdc08b91
+    digest: 3b153f96428a06c2c3c3420fa82df2ec83f2141f79fa4bc0d3740d1673200d69
     name: floriapp-mongodb
     type: application
     urls:
@@ -2335,6 +2335,17 @@ entries:
     - https://floriapp.github.io/helm/floritest-0.1.0.tgz
     version: 0.1.0
   horti-id:
+  - apiVersion: v2
+    appVersion: "603"
+    created: "2026-12-22T21:26:21.039994404Z"
+    description: Install horti-id environment
+    digest: dbb2c240416789d14cbfae21b5a8f8578bf069c2754502a59edfcfdaaf8f57a2
+    icon: https://raw.githubusercontent.com/floriapp/helm/main/floriapp-logo.png
+    name: horti-id
+    type: application
+    urls:
+    - https://floriapp.github.io/helm/horti-id-1.603.0.tgz
+    version: 1.603.0
   - apiVersion: v2
     appVersion: "600"
     created: "2026-12-17T16:51:08.904002815Z"
@@ -2698,4 +2709,4 @@ entries:
     urls:
     - https://floriapp.github.io/helm/horti-id-1.464.0.tgz
     version: 1.464.0
-generated: "2026-12-17T16:51:08.902985379Z"
+generated: "2026-12-22T21:26:21.038425561Z"
